@@ -208,132 +208,84 @@ const faqs = [
   },
 ];
 
-const menus = [
+const serviceGroups = [
   {
-    id: 'services',
-    label: 'Services',
-    columns: [
-      {
-        title: 'Individual tax',
-        items: [
-          { title: 'Individual returns (1040)', desc: 'Federal + state for employees & families', href: '#services' },
-          { title: 'Self-employed & freelancers', desc: '1099 income, Schedule C', href: '#services' },
-          { title: 'Amended & past-year returns', desc: 'Form 1040-X, unfiled years', href: '#services' },
-          { title: 'Tax extensions', desc: 'Form 4868', href: '#services' },
-        ],
-      },
-      {
-        title: 'Business tax',
-        items: [
-          { title: 'Partnerships (1065)', desc: 'Including partner K-1s', href: '#services' },
-          { title: 'S Corporations (1120-S)', desc: 'Including shareholder K-1s', href: '#services' },
-          { title: 'C Corporations (1120)', desc: 'Corporate income tax returns', href: '#services' },
-          { title: 'Business extensions', desc: 'Form 7004', href: '#services' },
-        ],
-      },
-      {
-        title: 'IRS support',
-        items: [
-          { title: 'IRS notices & letters', desc: 'Understand it and respond on time', href: '#services' },
-          { title: 'Missing or late filings', desc: 'Get back on track', href: '#services' },
-        ],
-      },
-    ],
-    cta: { title: 'Not sure what you need?', desc: 'Book a free 15-minute call →', href: '#consult' },
-  },
-  {
-    id: 'how',
-    label: 'How it works',
-    steps: [
-      { n: '01', title: 'Book a free call', desc: 'Tell us your situation, get a clear quote.' },
-      { n: '02', title: 'Upload securely', desc: 'Encrypted portal and a simple checklist.' },
-      { n: '03', title: 'We prepare & review', desc: 'Checked by at least two professionals.' },
-      { n: '04', title: 'Approve & file', desc: 'E-sign and we file right away.' },
-    ],
-    cta: { title: 'See the full process', desc: 'No office visit needed →', href: '#how-it-works' },
-  },
-  {
-    id: 'why',
-    label: 'Why Ambit',
-    columns: [
-      {
-        title: 'Accuracy',
-        items: [
-          { title: '4-eye review on every return', desc: 'A second professional checks each return', href: '#why-ambit' },
-          { title: '6-eye review for complex returns', desc: 'A senior expert adds a third check', href: '#why-ambit' },
-        ],
-      },
-      {
-        title: 'Speed',
-        items: [
-          { title: 'Ready after documents arrive', desc: 'After we receive complete documents', href: '#why-ambit' },
-          { title: 'Fast filing', desc: 'No delays once you approve', href: '#why-ambit' },
-        ],
-      },
-      {
-        title: 'Trust',
-        items: [
-          { title: 'Guided by a U.S. CPA', desc: 'Experienced tax professionals', href: '#why-ambit' },
-          { title: 'Secure & confidential', desc: 'Encrypted portal, NDA-bound team', href: '#why-ambit' },
-        ],
-      },
+    title: 'Individual tax',
+    items: [
+      { title: 'Individual returns (1040)', desc: 'Federal + state for employees & families' },
+      { title: 'Self-employed & freelancers', desc: '1099 income, Schedule C' },
+      { title: 'Amended & past-year returns', desc: 'Form 1040-X, unfiled years' },
+      { title: 'Tax extensions', desc: 'Form 4868' },
     ],
   },
   {
-    id: 'pricing',
-    label: 'Pricing',
-    prices: [
-      {
-        title: 'Simple return',
-        badge: 'Individual',
-        desc: 'W-2, standard deduction, federal + 1 state',
-        points: ['Federal Form 1040 + 1 state return', '4-eye professional review', 'Secure online portal & e-filing'],
-        href: '#pricing',
-      },
-      {
-        title: 'Self-employed & investors',
-        badge: 'Most requested',
-        desc: '1099, Schedule C, stocks, rentals',
-        points: ['Schedule C, 1099 & investment reporting', 'Multi-state & rental support', '4-eye or 6-eye senior review'],
-        href: '#pricing',
-        featured: true,
-      },
-      {
-        title: 'Business returns',
-        badge: 'Entities',
-        desc: '1065, 1120-S, 1120 with K-1s',
-        points: ['Partnerships, S-Corps & C-Corps', 'Partner & shareholder K-1 preparation', 'Dedicated senior quality review'],
-        href: '#pricing',
-      },
+    title: 'Business tax',
+    items: [
+      { title: 'Partnerships (1065)', desc: 'Including partner K-1s' },
+      { title: 'S Corporations (1120-S)', desc: 'Including shareholder K-1s' },
+      { title: 'C Corporations (1120)', desc: 'Corporate income tax returns' },
+      { title: 'Business extensions', desc: 'Form 7004' },
     ],
-    cta: { title: 'Get an exact price', desc: 'Answer 6 quick questions →', href: '#quote' },
   },
   {
-    id: 'resources',
-    label: 'Resources',
-    columns: [
-      {
-        title: 'Get ready',
-        items: [
-          { title: 'Tax document checklist', desc: 'Know exactly what to gather', href: '#deadlines' },
-          { title: 'Key tax deadlines', desc: 'March 15, April 15, October 15', href: '#deadlines' },
-        ],
-      },
-      {
-        title: 'Learn',
-        items: [
-          { title: 'Refund status help', desc: "Where's my refund?", href: 'https://www.irs.gov/wheres-my-refund' },
-          { title: 'Tax tips blog', desc: 'Plain-English tax guides', href: '/blog' },
-        ],
-      },
+    title: 'IRS support',
+    items: [
+      { title: 'IRS notices & letters', desc: 'Understand it and respond on time' },
+      { title: 'Missing or late filings', desc: 'Get back on track' },
     ],
-    cta: { title: 'Free checklist', desc: 'Get it by email →', href: '#deadlines' },
+  },
+];
+
+const processSteps = [
+  { n: '01', title: 'Book a free call', desc: 'Tell us your situation, get a clear quote.' },
+  { n: '02', title: 'Upload securely', desc: 'Encrypted portal and a simple checklist.' },
+  { n: '03', title: 'We prepare & review', desc: 'Checked by at least two professionals.' },
+  { n: '04', title: 'Approve & file', desc: 'E-sign and we file right away.' },
+];
+
+const whyGroups = [
+  {
+    title: 'Accuracy',
+    items: [
+      { title: '4-eye review on every return', desc: 'A second professional checks each return' },
+      { title: '6-eye review for complex returns', desc: 'A senior expert adds a third check' },
+    ],
   },
   {
-    id: 'faq',
-    label: 'FAQ',
-    questions: faqs.map((faq) => ({ title: faq.q, href: `#${faq.id}` })),
-    cta: { title: 'See all FAQs', desc: 'Common questions answered →', href: '#faq' },
+    title: 'Speed',
+    items: [
+      { title: 'Ready after documents arrive', desc: 'After we receive complete documents' },
+      { title: 'Fast filing', desc: 'No delays once you approve' },
+    ],
+  },
+  {
+    title: 'Trust',
+    items: [
+      { title: 'Guided by a U.S. CPA', desc: 'Experienced tax professionals' },
+      { title: 'Secure & confidential', desc: 'Encrypted portal, NDA-bound team' },
+    ],
+  },
+];
+
+const pricingPlans = [
+  {
+    title: 'Simple return',
+    badge: 'Individual',
+    desc: 'W-2, standard deduction, federal + 1 state',
+    points: ['Federal Form 1040 + 1 state return', '4-eye professional review', 'Secure online portal & e-filing'],
+  },
+  {
+    title: 'Self-employed & investors',
+    badge: 'Most requested',
+    desc: '1099, Schedule C, stocks, rentals',
+    points: ['Schedule C, 1099 & investment reporting', 'Multi-state & rental support', '4-eye or 6-eye senior review'],
+    featured: true,
+  },
+  {
+    title: 'Business returns',
+    badge: 'Entities',
+    desc: '1065, 1120-S, 1120 with K-1s',
+    points: ['Partnerships, S-Corps & C-Corps', 'Partner & shareholder K-1 preparation', 'Dedicated senior quality review'],
   },
 ];
 
@@ -358,21 +310,6 @@ const deadlines = [
     id="taxpayer-page"
     class="min-h-screen"
     style="background-color: #F7F5F1; font-family: 'DM Sans', 'Inter', sans-serif;"
-    x-data="{
-      open: null,
-      mobileOpen: false,
-      mobileItem: null,
-      toggle(name) { this.open = this.open === name ? null : name; },
-      toggleMobile(name) { this.mobileItem = this.mobileItem === name ? null : name; },
-      closeAll() { this.open = null; this.mobileOpen = false; this.mobileItem = null; },
-      openFaq(id) {
-        this.closeAll();
-        const el = document.getElementById(id);
-        if (el && el.tagName === 'DETAILS') { el.open = true; }
-      }
-    }"
-    @keydown.escape.window="closeAll()"
-    @click.outside="open = null"
   >
     <!-- Top Announcement Bar -->
     <div class="text-center text-xs sm:text-sm px-4 py-2.5 tracking-wide" style="background-color: #0F172A; color: #E2E8F0;">
@@ -382,168 +319,6 @@ const deadlines = [
         <a href="#consult" class="font-semibold underline underline-offset-4 transition-opacity hover:opacity-85" style="color: #E8C98A;">Book now →</a>
       </span>
     </div>
-
-    <!-- Sticky Header -->
-    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md transition-shadow" style="border-bottom: 1px solid #E7E1D6; box-shadow: 0 2px 16px rgba(15,23,42,0.04);">
-      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
-        <div class="flex items-center justify-between gap-4 h-[78px]">
-          <a href="/" class="flex items-center flex-shrink-0" aria-label="Ambit home">
-            <img src="/images/ambit_logo.png" alt="Ambit Tax and Accounting Services" class="h-11 sm:h-12 w-auto object-contain" />
-          </a>
-
-          <nav class="hidden lg:flex items-center gap-1" aria-label="Taxpayer page">
-            {menus.map((menu) => (
-              <button
-                type="button"
-                class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-sm font-semibold whitespace-nowrap transition-all cursor-pointer hover:bg-[#F7F5F1]"
-                :class={`open === '${menu.id}' ? 'text-[#E8C98A]' : 'text-[#0F172A]'`}
-                :style={`open === '${menu.id}' ? 'background-color: #0F172A;' : ''`}
-                @click={`toggle('${menu.id}')`}
-                :aria-expanded={`open === '${menu.id}'`}
-              >
-                {menu.label}
-                <span class="text-[9px] opacity-80" x-text={`open === '${menu.id}' ? '▲' : '▼'`}></span>
-              </button>
-            ))}
-          </nav>
-
-          <div class="hidden lg:flex items-center gap-5">
-            <a href="tel:+17068949160" class="inline-flex items-center gap-2 text-sm font-semibold whitespace-nowrap transition-colors hover:text-[#1a4480]" style="color: #0F172A;">
-              <svg class="w-4 h-4 flex-shrink-0" style="color: #A6854E;" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-              </svg>
-              +1 (706) 894-9160
-            </a>
-            <a
-              href="#consult"
-              class="inline-flex items-center gap-2 whitespace-nowrap px-5 py-2.5 rounded-xl text-sm font-bold text-white transition-all hover:opacity-95 hover:-translate-y-0.5"
-              style="background-color: #0F172A; box-shadow: 0 4px 14px rgba(15,23,42,0.16);"
-            >
-              Book a Free Consultation
-            </a>
-          </div>
-
-          <button type="button" class="lg:hidden p-2 rounded-xl border" style="border-color: #E7E1D6;" @click="mobileOpen = !mobileOpen; open = null" :aria-expanded="mobileOpen" aria-label="Menu">
-            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="#0F172A"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7h16M4 12h16M4 17h16"/></svg>
-          </button>
-        </div>
-      </div>
-
-      <!-- Desktop Dropdown Panel -->
-      <div class="hidden lg:block absolute left-0 right-0" x-show="open" x-cloak x-transition.opacity.duration.150ms style="border-top: 3px solid #C4A574;">
-        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-4">
-          {menus.map((menu) => (
-            <div
-              x-show={`open === '${menu.id}'`}
-              class="rounded-2xl bg-white p-7"
-              style="border: 1px solid #E7E1D6; box-shadow: 0 24px 60px rgba(15,23,42,0.12);"
-            >
-              {menu.columns && (
-                <div class={`grid gap-7 ${menu.cta ? 'lg:grid-cols-[1fr_1fr_1fr_240px]' : 'lg:grid-cols-3'}`}>
-                  {menu.columns.map((col) => (
-                    <div>
-                      <div class="text-[11px] font-bold uppercase tracking-[0.18em] mb-3 px-3" style="color: #A6854E;">{col.title}</div>
-                      <div class="space-y-1">
-                        {col.items.map((item) => (
-                          <a href={item.href} class="block rounded-xl px-3 py-2.5 transition-colors hover:bg-[#F7F5F1]" @click="closeAll()" {...(item.href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
-                            <div class="text-sm font-bold" style="color: #0F172A;">{item.title}</div>
-                            <div class="text-xs mt-0.5" style="color: #64748B;">{item.desc}</div>
-                          </a>
-                        ))}
-                      </div>
-                    </div>
-                  ))}
-                  {menu.cta && (
-                    <a href={menu.cta.href} class="rounded-2xl p-5 flex flex-col justify-end min-h-[150px] transition-transform hover:-translate-y-0.5" style="background: linear-gradient(160deg, #0F172A 0%, #162B4D 100%);" @click="closeAll()">
-                      <div class="text-sm font-bold text-white">{menu.cta.title}</div>
-                      <div class="text-xs mt-1.5 font-semibold" style="color: #E8C98A;">{menu.cta.desc}</div>
-                    </a>
-                  )}
-                </div>
-              )}
-
-              {menu.steps && (
-                <div class="grid gap-4 lg:grid-cols-[1fr_1fr_1fr_1fr_240px]">
-                  {menu.steps.map((step) => (
-                    <a href="#how-it-works" class="rounded-xl p-4 transition-colors hover:bg-[#F7F5F1]" @click="closeAll()">
-                      <div class="text-xs font-extrabold tracking-widest mb-1.5" style="color: #A6854E;">STEP {step.n}</div>
-                      <div class="text-sm font-bold" style="color: #0F172A;">{step.title}</div>
-                      <div class="text-xs mt-1 leading-relaxed" style="color: #64748B;">{step.desc}</div>
-                    </a>
-                  ))}
-                  <a href={menu.cta.href} class="rounded-2xl p-5 flex flex-col justify-end transition-transform hover:-translate-y-0.5" style="background: linear-gradient(160deg, #0F172A 0%, #162B4D 100%);" @click="closeAll()">
-                    <div class="text-sm font-bold text-white">{menu.cta.title}</div>
-                    <div class="text-xs mt-1.5 font-semibold" style="color: #E8C98A;">{menu.cta.desc}</div>
-                  </a>
-                </div>
-              )}
-
-              {menu.prices && (
-                <div class="grid gap-4 lg:grid-cols-[1fr_1fr_1fr_240px]">
-                  {menu.prices.map((price) => (
-                    <a href={price.href} class="rounded-2xl p-5 transition-all hover:bg-[#FAF8F4]" style={price.featured ? 'border: 1.5px solid #C4A574; background-color: #FDFBF7;' : 'border: 1px solid #E7E1D6;'} @click="closeAll()">
-                      <div class="text-sm font-bold" style="color: #0F172A;">{price.title}</div>
-                      <div class="text-lg font-extrabold mt-1.5" style="color: #0F172A;">Quote before we start</div>
-                      <div class="text-xs mt-1 leading-relaxed" style="color: #64748B;">{price.desc}</div>
-                    </a>
-                  ))}
-                  <a href={menu.cta.href} class="rounded-2xl p-5 flex flex-col justify-end transition-transform hover:-translate-y-0.5" style="background: linear-gradient(160deg, #0F172A 0%, #162B4D 100%);" @click="closeAll()">
-                    <div class="text-sm font-bold text-white">{menu.cta.title}</div>
-                    <div class="text-xs mt-1.5 font-semibold" style="color: #E8C98A;">{menu.cta.desc}</div>
-                  </a>
-                </div>
-              )}
-
-              {menu.questions && (
-                <div class="grid gap-5 lg:grid-cols-[1fr_240px]">
-                  <div>
-                    <div class="text-[11px] font-bold uppercase tracking-[0.18em] mb-3" style="color: #A6854E;">Popular questions</div>
-                    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
-                      {menu.questions.map((question) => (
-                        <a href={question.href} class="rounded-xl px-4 py-3 text-sm font-semibold transition-colors hover:bg-[#F7F5F1]" style="border: 1px solid #E7E1D6; color: #0F172A;" @click={`openFaq('${question.href.slice(1)}')`}>{question.title}</a>
-                      ))}
-                    </div>
-                  </div>
-                  <a href={menu.cta.href} class="rounded-2xl p-5 flex flex-col justify-end transition-transform hover:-translate-y-0.5" style="background: linear-gradient(160deg, #0F172A 0%, #162B4D 100%);" @click="closeAll()">
-                    <div class="text-sm font-bold text-white">{menu.cta.title}</div>
-                    <div class="text-xs mt-1.5 font-semibold" style="color: #E8C98A;">{menu.cta.desc}</div>
-                  </a>
-                </div>
-              )}
-            </div>
-          ))}
-        </div>
-      </div>
-
-      <!-- Mobile Menu -->
-      <div class="lg:hidden bg-white px-4 pb-5 shadow-lg" x-show="mobileOpen" x-cloak style="border-top: 3px solid #C4A574;">
-        {menus.map((menu) => (
-          <div class="border-b" style="border-color: #E7E1D6;">
-            <button type="button" class="w-full flex items-center justify-between py-3.5 text-sm font-semibold" style="color: #0F172A;" @click={`toggleMobile('${menu.id}')`}>
-              <span>{menu.label}</span>
-              <span class="text-[10px]" style="color: #A6854E;" x-text={`mobileItem === '${menu.id}' ? '▲' : '▼'`}></span>
-            </button>
-            <div class="pb-3.5 space-y-2 pl-2" x-show={`mobileItem === '${menu.id}'`} x-cloak>
-              {menu.columns && menu.columns.flatMap((col) => col.items).map((item) => (
-                <a href={item.href} class="block text-sm py-0.5" style="color: #475569;" @click="closeAll()">{item.title}</a>
-              ))}
-              {menu.steps && menu.steps.map((step) => (
-                <a href="#how-it-works" class="block text-sm py-0.5" style="color: #475569;" @click="closeAll()">{step.n} {step.title}</a>
-              ))}
-              {menu.prices && menu.prices.map((price) => (
-                <a href="#pricing" class="block text-sm py-0.5" style="color: #475569;" @click="closeAll()">{price.title}</a>
-              ))}
-              {menu.questions && menu.questions.map((question) => (
-                <a href={question.href} class="block text-sm py-0.5" style="color: #475569;" @click={`openFaq('${question.href.slice(1)}')`}>{question.title}</a>
-              ))}
-              {menu.cta && <a href={menu.cta.href} class="block text-sm font-semibold pt-1" style="color: #1a4480;" @click="closeAll()">{menu.cta.title}</a>}
-            </div>
-          </div>
-        ))}
-        <a href="tel:+17068949160" class="block py-3.5 text-sm font-semibold" style="color: #0F172A;">+1 (706) 894-9160</a>
-        <a href="#consult" class="flex items-center justify-center px-4 py-3.5 rounded-xl text-sm font-bold text-white" style="background-color: #0F172A;" @click="closeAll()">Book a Free Consultation</a>
-      </div>
-    </header>
 
     <!-- ===== HERO + SECURITY FRAME ===== -->
     <section
@@ -640,7 +415,7 @@ const deadlines = [
           </div>
 
           <!-- Right Column: Consultation Form Card -->
-          <div id="consult" class="lg:col-span-5 scroll-mt-24">
+          <div id="consult" class="lg:col-span-5 scroll-mt-6">
             <div
               class="bg-white rounded-3xl overflow-hidden"
               style="border: 1px solid #E7E1D6; box-shadow: 0 24px 60px rgba(15,23,42,0.09);"
@@ -781,7 +556,7 @@ const deadlines = [
         <!-- Security Pillars (Inside Hero Frame) -->
         <div
           id="security"
-          class="mt-14 lg:mt-16 rounded-3xl bg-white p-6 sm:p-8 lg:p-10 scroll-mt-24"
+          class="mt-14 lg:mt-16 rounded-3xl bg-white p-6 sm:p-8 lg:p-10 scroll-mt-6"
           style="border: 1px solid #E7E1D6; box-shadow: 0 18px 48px rgba(15,23,42,0.06);"
           x-data="{ activeTab: 0 }"
         >
@@ -855,7 +630,7 @@ const deadlines = [
     </section>
 
     <!-- ===== TEAM ===== -->
-    <section id="team" class="py-18 lg:py-24 scroll-mt-24" style="background-color: #FDF9F3; border-top: 1px solid #EBE7E1;" x-data="{ openProfile: -1 }">
+    <section id="team" class="py-18 lg:py-24" style="background-color: #FDF9F3; border-top: 1px solid #EBE7E1;" x-data="{ openProfile: -1 }">
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
         <div class="max-w-3xl mb-12">
           <p class="text-xs sm:text-sm font-semibold uppercase tracking-[0.16em] mb-3" style="color: #2738C0;">
@@ -925,7 +700,7 @@ const deadlines = [
     </section>
 
     <!-- ===== SERVICES ===== -->
-    <section id="services" class="py-18 lg:py-24 bg-white scroll-mt-24">
+    <section id="services" class="py-18 lg:py-24 bg-white">
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
         <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-12">
           <div class="max-w-2xl">
@@ -940,7 +715,7 @@ const deadlines = [
         </div>
 
         <div class="grid md:grid-cols-3 gap-6">
-          {menus[0].columns.map((col, colIdx) => (
+          {serviceGroups.map((col, colIdx) => (
             <div
               class="rounded-3xl p-7 flex flex-col transition-all hover:-translate-y-0.5"
               style="background: #FAF8F4; border: 1px solid #E7E1D6; box-shadow: 0 6px 24px rgba(15,23,42,0.03);"
@@ -998,7 +773,7 @@ const deadlines = [
     </section>
 
     <!-- ===== HOW IT WORKS ===== -->
-    <section id="how-it-works" class="py-18 lg:py-24 scroll-mt-24" style="background-color: #F7F5F1; border-top: 1px solid #EBE7E1;">
+    <section id="how-it-works" class="py-18 lg:py-24" style="background-color: #F7F5F1; border-top: 1px solid #EBE7E1;">
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
         <div class="max-w-2xl mb-12">
           <p class="text-xs font-bold uppercase tracking-[0.18em] mb-2.5" style="color: #A6854E;">How it works</p>
@@ -1008,7 +783,7 @@ const deadlines = [
         </div>
 
         <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          {menus[1].steps.map((step) => (
+          {processSteps.map((step) => (
             <div
               class="bg-white rounded-3xl p-6 sm:p-7 flex flex-col justify-between transition-all hover:-translate-y-1"
               style="border: 1px solid #E7E1D6; box-shadow: 0 8px 24px rgba(15,23,42,0.04);"
@@ -1035,7 +810,7 @@ const deadlines = [
     <!-- ===== WHY AMBIT ===== -->
     <section
       id="why-ambit"
-      class="py-18 lg:py-24 relative overflow-hidden scroll-mt-24"
+      class="py-18 lg:py-24 relative overflow-hidden"
       style="background: linear-gradient(160deg, #0B1220 0%, #0F172A 60%, #152642 100%);"
     >
       <div
@@ -1051,7 +826,7 @@ const deadlines = [
         </div>
 
         <div class="grid md:grid-cols-3 gap-6">
-          {menus[2].columns.map((col, idx) => (
+          {whyGroups.map((col, idx) => (
             <div
               class="rounded-3xl p-7 backdrop-blur-sm"
               style="background-color: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.12);"
@@ -1075,7 +850,7 @@ const deadlines = [
     </section>
 
     <!-- ===== PRICING ===== -->
-    <section id="pricing" class="py-18 lg:py-24 scroll-mt-24" style="background-color: #F7F5F1;">
+    <section id="pricing" class="py-18 lg:py-24" style="background-color: #F7F5F1;">
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
         <div class="max-w-2xl mb-12">
           <p class="text-xs font-bold uppercase tracking-[0.18em] mb-2.5" style="color: #A6854E;">Pricing</p>
@@ -1088,7 +863,7 @@ const deadlines = [
         </div>
 
         <div class="grid md:grid-cols-3 gap-6 items-stretch">
-          {menus[3].prices.map((price) => (
+          {pricingPlans.map((price) => (
             <div
               class="rounded-3xl p-7 sm:p-8 flex flex-col justify-between transition-all hover:-translate-y-1"
               style={price.featured
@@ -1141,11 +916,11 @@ const deadlines = [
     </section>
 
     <!-- ===== DETAILED QUOTE ===== -->
-    <section id="quote" class="py-18 lg:py-24 bg-white scroll-mt-24">
+    <section id="quote" class="py-18 lg:py-24 bg-white">
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
         <div class="grid lg:grid-cols-12 gap-10 xl:gap-14 items-start">
           <!-- Left Sticky Context -->
-          <div class="lg:col-span-4 lg:sticky lg:top-28">
+          <div class="lg:col-span-4 lg:sticky lg:top-8">
             <p class="text-xs font-bold uppercase tracking-[0.18em] mb-2.5" style="color: #A6854E;">Detailed quote</p>
             <h2 class="text-3xl sm:text-4xl font-bold leading-tight mb-4" style="font-family: 'Poppins', sans-serif; color: #0F172A; letter-spacing: -0.02em;">
               Get my quote
@@ -1283,7 +1058,7 @@ const deadlines = [
     </section>
 
     <!-- ===== DEADLINES & CHECKLIST ===== -->
-    <section id="deadlines" class="py-18 lg:py-24 scroll-mt-24" style="background-color: #F7F5F1; border-top: 1px solid #EBE7E1;">
+    <section id="deadlines" class="py-18 lg:py-24" style="background-color: #F7F5F1; border-top: 1px solid #EBE7E1;">
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 grid lg:grid-cols-12 gap-8 xl:gap-12 items-center">
         <div class="lg:col-span-7">
           <p class="text-xs font-bold uppercase tracking-[0.18em] mb-2.5" style="color: #A6854E;">Key deadlines</p>
@@ -1367,7 +1142,7 @@ const deadlines = [
     </section>
 
     <!-- ===== FAQ ===== -->
-    <section id="faq" class="py-18 lg:py-24 bg-white scroll-mt-24">
+    <section id="faq" class="py-18 lg:py-24 bg-white">
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
         <div class="grid lg:grid-cols-12 gap-10 xl:gap-14 items-start">
           <div class="lg:col-span-4">
@@ -1391,7 +1166,7 @@ const deadlines = [
             {faqs.map((faq) => (
               <details
                 id={faq.id}
-                class="group rounded-2xl border bg-white transition-all open:shadow-md scroll-mt-28"
+                class="group rounded-2xl border bg-white transition-all open:shadow-md scroll-mt-6"
                 style="border-color: #E7E1D6;"
               >
                 <summary class="flex items-center justify-between gap-4 cursor-pointer px-6 py-5 font-bold text-base" style="color: #0F172A;">
